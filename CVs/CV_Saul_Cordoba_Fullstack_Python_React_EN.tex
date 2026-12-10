@@ -1,0 +1,89 @@
+\documentclass[letterpaper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=0.45in]{geometry}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    pdftitle={Saul Cordoba - Resume - Full-Stack Python React},
+    pdfauthor={Saul Cordoba},
+    pdfsubject={Full-Stack Developer | Python (FastAPI), React, TypeScript, SQL, AI Coding Tools},
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\urlstyle{same}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=1pt, topsep=1.5pt, parsep=0pt, partopsep=0pt}
+
+\begin{document}
+
+%--- HEADER ---
+\begin{center}
+    {\Huge \bfseries SAÚL CÓRDOBA} \\[3pt]
+    {\Large \textbf{Full-Stack Developer | Python, React, TypeScript, SQL | AI Coding Tools}} \\[2pt]
+    Villavicencio, Colombia (Remote; available for U.S. Central hours) \\
+    (+57) 321 961 1182 | \href{mailto:sauleduardo1111@gmail.com}{sauleduardo1111@gmail.com} | \href{https://github.com/Garetetete}{GitHub: Garetetete} | \href{https://www.linkedin.com/in/saul-cordoba-a2997427b}{LinkedIn} | \textbf{English:} B2 | \textbf{Spanish:} Native
+\end{center}
+
+%--- SUMMARY ---
+\section{PROFESSIONAL SUMMARY}
+\textbf{Full-stack developer} who builds production software across backend, frontend and relational data. \textbf{I designed, built and shipped to production from scratch --- solo, end to end --- a multi-tenant SaaS platform for AI-powered document analysis}: \textbf{FastAPI/Python} backend with 120+ REST/SSE endpoints, PostgreSQL with row-level security and 8 Docker services. I build interfaces in \textbf{React and TypeScript}, and I use \textbf{AI coding agents (Claude Code) every day in my professional workflow}: specification first, tests for every requirement, and I review and take responsibility for every change that ships.
+
+%--- SKILLS ---
+\section{TECHNICAL SKILLS}
+\begin{itemize}
+    \item \textbf{Languages:} Python, TypeScript/JavaScript, SQL, C\# (.NET), Java.
+    \item \textbf{Backend:} FastAPI, Pydantic, REST and SSE APIs, asynchronous processing, retries with exponential backoff, OAuth2 and OIDC (Keycloak), JWT, .NET (Clean Architecture).
+    \item \textbf{Frontend:} React, TypeScript, Vite, Angular, TailwindCSS; tests with Vitest and Playwright.
+    \item \textbf{Databases:} PostgreSQL (relational modeling, row-level security, JSONB, versioned migrations, pgvector), Oracle, SQL Server, MongoDB, Redis.
+    \item \textbf{AI coding tools \& AI:} Claude Code (daily professional use), spec-driven development (OpenSpec), TDD, review of AI-generated code; Claude, Gemini and OpenAI APIs, RAG, structured output.
+    \item \textbf{DevOps:} Docker and Docker Compose, GitHub Actions, Azure DevOps, CI/CD, Linux, nginx.
+\end{itemize}
+
+%--- EXPERIENCE ---
+\section{PROFESSIONAL EXPERIENCE}
+
+\textbf{Software Developer} \hfill \textbf{2025 -- Present} \\
+\textit{SASOFTCO} \hfill \textit{Villavicencio, Colombia}
+\begin{itemize}
+    \item \textbf{Creator of a multi-tenant SaaS platform for AI-powered document analysis} (\textbf{in production}, government and insurance clients), built from scratch end to end: layered \textbf{FastAPI backend (Python 3.11) with 120+ REST/SSE endpoints} and 8 services in Docker Compose.
+    \item \textbf{Relational data}: multi-tenant \textbf{PostgreSQL 15 with row-level security (RLS)}, versioned migrations and secrets encrypted at rest; Keycloak (OAuth2/OIDC) with JWT validation and per-view permissions.
+    \item \textbf{API integrations}: third-party and cloud storage APIs (OneDrive/SharePoint, Google Drive) with pagination, error handling and retries with exponential backoff; real-time progress streaming over SSE.
+    \item \textbf{Frontend and backend} development on .NET microservices with \textbf{React and Angular} for government and insurance platforms; CI/CD pipelines on Azure DevOps and GitHub Actions.
+    \item \textbf{AI-assisted development as daily practice}: Claude Code with written specifications, automated tests (pytest) and quality gates (ruff) in CI; every generated change is reviewed before it is merged.
+    \item \textbf{Cut AI inference costs by over 50\%} through consumption control, caching and fault tolerance.
+\end{itemize}
+
+\textbf{Developer / Data Analyst} \hfill \textbf{2024 -- 2025} \\
+\textit{Btilink SAS} \hfill \textit{Villavicencio, Colombia}
+\begin{itemize}
+    \item \textbf{Data analyst for Aera Energy LLC} (U.S. oil company): \textbf{SQL queries against Oracle} databases plus Tableau and Power BI dashboards (production volumes, revenue and outflows) used by several teams.
+\end{itemize}
+
+%--- PROJECTS ---
+\section{PROJECTS (PUBLIC CODE: \href{https://github.com/Garetetete}{github.com/Garetetete})}
+\begin{itemize}
+    \item \textbf{rag-doc-assistant} --- \textbf{FastAPI + React 19 + TypeScript + PostgreSQL (pgvector)}: document Q\&A with verifiable citations, SSE streaming and cost-based model routing. Written spec-first; \textbf{108 tests} (pytest, Vitest, Playwright) with CI.
+    \item \textbf{extractor-cuestionarios} --- \textbf{FastAPI + React + TypeScript}, deployed: turns PDF, DOCX and XLSX questionnaires into validated JSON with an LLM; 80+ backend tests.
+    \item \textbf{manukora-sop-briefing} --- Python: calculations done in deterministic code and narrative written by the model; \textbf{77 tests}, CI on three operating systems.
+\end{itemize}
+
+%--- EDUCATION ---
+\section{EDUCATION}
+\textbf{Postgraduate Specialization in Software Engineering} --- Universidad de los Llanos, Colombia \hfill \textbf{2025 -- 2026} \
+\textbf{Postgraduate Specialization in Industrial Instrumentation \& Control} --- Universidad de los Llanos \hfill \textbf{2024 -- 2025} \
+\textbf{B.Sc. in Electronics Engineering} --- Universidad de los Llanos, Colombia \hfill \textbf{2018 -- 2024}
+
+\end{document}

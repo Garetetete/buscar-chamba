@@ -1,0 +1,41 @@
+SAÚL CÓRDOBA
+Full-Stack Developer | Python, React, TypeScript, SQL | AI Coding Tools
+Villavicencio, Colombia (Remote; available for U.S. Central hours)
+(+57) 321 961 1182 | sauleduardo1111@gmail.com
+GitHub: https://github.com/Garetetete
+LinkedIn: https://www.linkedin.com/in/saul-cordoba-a2997427b
+English: B2 | Spanish: Native
+
+PROFESSIONAL SUMMARY
+Full-stack developer who builds production software across backend, frontend and relational data. I designed, built and shipped to production from scratch (solo, end to end) a multi-tenant SaaS platform for AI-powered document analysis: FastAPI/Python backend with 120+ REST/SSE endpoints, PostgreSQL with row-level security and 8 Docker services. I build interfaces in React and TypeScript, and I use AI coding agents (Claude Code) every day in my professional workflow: specification first, tests for every requirement, and I review and take responsibility for every change that ships.
+
+TECHNICAL SKILLS
+- Languages: Python, TypeScript/JavaScript, SQL, C# (.NET), Java.
+- Backend: FastAPI, Pydantic, REST and SSE APIs, asynchronous processing, retries with exponential backoff, OAuth2/OIDC (Keycloak), JWT, .NET (Clean Architecture).
+- Frontend: React, TypeScript, Vite, Angular, TailwindCSS; tests with Vitest and Playwright.
+- Databases: PostgreSQL (relational modeling, row-level security, JSONB, versioned migrations, pgvector), Oracle, SQL Server, MongoDB, Redis.
+- AI coding tools & AI: Claude Code (daily professional use), spec-driven development (OpenSpec), TDD, review of AI-generated code; Claude, Gemini and OpenAI APIs, RAG, structured output.
+- DevOps: Docker and Docker Compose, GitHub Actions, Azure DevOps, CI/CD, Linux, nginx.
+
+PROFESSIONAL EXPERIENCE
+
+Software Developer | SASOFTCO | Villavicencio, Colombia | 2025 - Present
+- Creator of a multi-tenant SaaS platform for AI-powered document analysis (in production, government and insurance clients), built from scratch end to end: layered FastAPI backend (Python 3.11) with 120+ REST/SSE endpoints and 8 services in Docker Compose.
+- Relational data: multi-tenant PostgreSQL 15 with row-level security (RLS), versioned migrations and secrets encrypted at rest; Keycloak (OAuth2/OIDC) with JWT validation and per-view permissions.
+- API integrations: third-party and cloud storage APIs (OneDrive/SharePoint, Google Drive) with pagination, error handling and retries with exponential backoff; real-time progress streaming over SSE.
+- Frontend and backend development on .NET microservices with React and Angular for government and insurance platforms; CI/CD pipelines on Azure DevOps and GitHub Actions.
+- AI-assisted development as daily practice: Claude Code with written specifications, automated tests (pytest) and quality gates (ruff) in CI; every generated change is reviewed before it is merged.
+- Cut AI inference costs by over 50% through consumption control, caching and fault tolerance.
+
+Developer / Data Analyst | Btilink SAS | Villavicencio, Colombia | 2024 - 2025
+- Data analyst for Aera Energy LLC (U.S. oil company): SQL queries against Oracle databases plus Tableau and Power BI dashboards (production volumes, revenue and outflows) used by several teams.
+
+PROJECTS (public code: https://github.com/Garetetete)
+- rag-doc-assistant: FastAPI + React 19 + TypeScript + PostgreSQL (pgvector). Document Q&A with verifiable citations, SSE streaming and cost-based model routing. Written spec-first; 108 tests (pytest, Vitest, Playwright) with CI. https://github.com/Garetetete/rag-doc-assistant
+- extractor-cuestionarios: FastAPI + React + TypeScript, deployed. Turns PDF, DOCX and XLSX questionnaires into validated JSON with an LLM; 80+ backend tests. https://github.com/Garetetete/extractor-cuestionarios
+- manukora-sop-briefing: Python. Calculations done in deterministic code and narrative written by the model; 77 tests, CI on three operating systems. https://github.com/Garetetete/manukora-sop-briefing
+
+EDUCATION
+- Postgraduate Specialization in Software Engineering, Universidad de los Llanos, Colombia (2025 - 2026)
+- Postgraduate Specialization in Industrial Instrumentation & Control, Universidad de los Llanos, Colombia (2024 - 2025)
+- B.Sc. in Electronics Engineering, Universidad de los Llanos, Colombia (2018 - 2024)

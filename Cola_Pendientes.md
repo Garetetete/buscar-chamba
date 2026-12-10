@@ -1,7 +1,30 @@
 # Cola de postulación — pendientes de enviar
 
-> Actualizado: 11 de noviembre de 2026. Solo quedan los barridos de las últimas dos semanas; lo
+> Actualizado: 26 de noviembre de 2026. La lista depurada y verificada, con todo lo recomendado
+> de todos los portales, está en `Recomendadas_2026-11-26.md`. Solo quedan los barridos de las últimas dos semanas; lo
 > anterior está en `Archivo/Cola_Pendientes_hasta_2026-10-05.md`.
+
+## Nuevas del barrido del 20 de noviembre — ver `Vacantes_2026-11-20.md`
+
+| Vacante | Enlace | Por qué |
+|---|---|---|
+| **Sagan Recruitment — Full-Stack Developer (Python, React y herramientas de IA)** · remoto LATAM · **USD 4.250–5.000** | ~~https://saganrecruitment.com/a/52af165842~~ **postulada: respuestas del 21 nov y video subido el 4 dic** | FastAPI, React/TypeScript, SQL y Claude Code · **2–4 años** · horario Central de EE. UU. · CV en inglés |
+| **Truelogic — Junior/Semi-Senior Back-End Engineer (.NET)** · 100 % remoto, USD | https://jobs.ashbyhq.com/truelogic/20fd90cf-afb3-49a8-bb64-4099d7ea9c79 | C#/.NET Core, ORM y pruebas automatizadas · buscan junior y semi-senior · sin cifra de años |
+| **NTT DATA — Ingeniero/a de Inteligencia Artificial** · Colombia · 185 post. | https://co.linkedin.com/jobs/view/4492165362 | Python y FastAPI, RAG y agentes · no pide años · también nombran Java, PyTorch y MLOps |
+| **Lisit — AI Engineer / Python** · remoto Colombia · 10 post. | ~~https://www.getonbrd.com/jobs/ai-engineer-python-senior-lisit-remote~~ **enviada el 21 nov** | Agentes de IA y automatización en Python · contrato de 3 meses · sesiones puntuales en Medellín |
+| **XpertGroup — Desarrollador Fullstack** · teletrabajo, indefinido · 200+ post. | https://co.linkedin.com/jobs/view/4492078683 | Agentes de IA, Angular/React, Azure DevOps · no pide años · backend en Node/NestJS y AWS |
+| **Callao Empresas — DevOps Junior e IT Operations** · 100 % remoto LATAM | ~~CV a arojas@elcallao.com~~ **enviada el 21 nov** | Linux y Bash o Python, aprendiendo AWS y CI/CD con equipo senior |
+| **Full Stack .NET / React (remediación de vulnerabilidades)** · LATAM remoto | ~~Mensaje directo a Maria Oliveros~~ **nota enviada el 21 nov; falta el mensaje con el CV cuando acepte** | C# y React, valoran Claude Code · muro: Kubernetes |
+| **Generative AI Engineer** · LATAM · 1–3 años | ~~Mensaje directo a Pilar Fuentes~~ **nota enviada el 21 nov; falta el mensaje con el CV cuando acepte** | Python, RAG, agentes, MCP y LangGraph · preguntar si aceptan Colombia |
+
+## Nuevas del barrido del 15 de noviembre — ver `Vacantes_2026-11-15.md`
+
+| Vacante | Enlace | Por qué |
+|---|---|---|
+| ❌ **Enviada el 16 nov, rechazada el 1 dic** · **Alegra — Cloud Security Engineer (AI-First)** · 100 % remoto · 29 post. | https://co.linkedin.com/jobs/view/4489866997 | Agentes con MCP que hacen triage y piden aprobación humana · solo 6 meses en cloud/DevOps · muro: AWS |
+| **Masiv — Junior Software Developer (Integrations)** · 200+ post. | https://co.linkedin.com/jobs/view/4469088027 | .NET C#, integraciones, pruebas unitarias · 1 año · confirmar remoto |
+| **SoftServe — Junior DevOps Engineer** · remoto Colombia · 57 post. | https://co.linkedin.com/jobs/view/4489825553 | CI/CD, Linux y scripts en Python · 6 meses · operación con guardias, inglés B2+ |
+| **Story of the Season — Software Developer** · remoto · **USD 50–55K/año** | CV y carta a svyatoslav@storyoftheseason.co y chris@storyoftheseason.co, con enlace a algo construido | Next.js + Supabase con RLS y Claude · **3–5 años** |
 
 ## Nuevas del barrido del 11 de noviembre — ver `Vacantes_2026-11-11.md`
 
@@ -9,7 +32,7 @@
 |---|---|---|
 | **Algoworks — Generative AI Engineer (Prompt/LLM, text-to-query)** · remoto LATAM con Colombia · contrato · 51 post. | https://co.linkedin.com/jobs/view/4489988842 | Validación, salida estructurada y evals automáticas con varios modelos · 2+ años de Python |
 | **Velozient — Back-End Developer (Python/AWS)** · remoto, Junior a Mid · 12 meses · 200+ post. | https://co.linkedin.com/jobs/view/4489470997 | Integraciones en Python (Salesforce, ERP, AWS) con Claude Code · 1+ año |
-| **Softechassociate — Software Engineer (Python)** · remoto LATAM · **USD 3.000–5.000** | https://www.getonbrd.com/jobs/programming/software-engineer-python-softtechassociate-remote | FastAPI/Django, REST, Postgres, pruebas · sin años · verificar la empresa |
+| **Softechassociate — Software Engineer (Python)** · remoto LATAM · **USD 3.000–5.000** | https://www.getonbrd.com/jobs/programming/software-engineer-python-softtechassociate-remote | ⚠️ **No postular** (revisado el 16 nov): dominio creado en junio de 2026, su sitio dice que no tiene vacantes y ofrece un programa donde ellos postulan por ti y cobran parte de tu sueldo |
 | **EPAM — Full Stack Developer Semi Senior** · remoto Colombia | CV a angelica_acosta@epam.com (asunto "Full Stack Developer Semi Senior") | React/TS + Node o Python, OAuth/OIDC · **3–5 años** |
 | **Praxis — AI Engineer / FDE** · remoto LATAM, contratista | CV en inglés a c.collantes@staff.praxisglobe.com con cargo, aspiración en USD y país | RAG, agentes, Python · ya está en proceso con Praxis: mencionarlo |
 | **ZYAKU — Backend Engineer (Node.js/Postgres)** · "Remote anywhere" · junior USD 30–45K/año | https://wellfound.com/jobs/5031256-mobile-engineer-react-native-expo-clone | Postgres correcto bajo reintentos, colas, Redis · 0–2 años · confirmar que acepta Colombia |
@@ -19,19 +42,18 @@
 | Vacante | Enlace | Por qué |
 |---|---|---|
 | **Five9 — Systems Integration Engineer II** · Colombia · 99 post. | https://co.linkedin.com/jobs/view/4469612367 | Integraciones en Python con APIs, manejo de fallos, runbook y reportes · **2–4 años** · confirmar remoto |
-| **CritPath — Founding Full-Stack (contract-to-hire)** · **USD 3.000/mes** | https://wellfound.com/jobs/5008746-founding-full-stack-engineer-contract-to-hire | Resumen con IA que nunca inventa cifras (igual a Manukora) · FastAPI, Postgres, React · nota con 5 preguntas · ⚠️ Wellfound dice solo EE. UU.: preguntar |
-| **Improving — Full-Stack (React + Python)** · remoto AR/CO/MX/CR · 5 post. | https://www.getonbrd.com/jobs/programming/full-stack-software-engineer-react-python-improving-remote | Python dentro de una app React existente · sin años explícitos · etiqueta Senior |
-| **Mint Data — Web Scraping Developer** · 100 % remoto · 170 post. | https://co.linkedin.com/jobs/view/4488084490 | Scrapers en Python + Claude/Cursor a diario · 2+ años · B2 |
-| **Bridgenext — AI Engineer (GenAI) / Full Stack AWS + LLM / Agentic Engineer** · remoto Colombia | CV a victoria.guala@bridgenext.com | Tres vacantes de IA abiertas a Colombia · decir a cuál aplica y preguntar años y salario |
+| **CritPath — Founding Full-Stack (contract-to-hire)** · **USD 3.000/mes** | https://wellfound.com/jobs/5008746-founding-full-stack-engineer-contract-to-hire | Resumen con IA que nunca inventa cifras (igual a Manukora) · FastAPI, Postgres, React · nota con 5 preguntas · ⚠️ Wellfound dice solo EE. UU.: preguntar · **postulada por Saúl el 8 nov; Wellfound la dio por vencida el 3 dic sin respuesta** |
+| **Improving — Full-Stack (React + Python)** · remoto AR/CO/MX/CR · 5 post. | ~~https://www.getonbrd.com/jobs/programming/full-stack-software-engineer-react-python-improving-remote~~ **cerrada (21 nov)** | Python dentro de una app React existente · sin años explícitos · etiqueta Senior |
+| **Mint Data — Web Scraping Developer** · 100 % remoto · 170 post. | ~~https://co.linkedin.com/jobs/view/4488084490~~ **cerrada (16 nov)** | Scrapers en Python + Claude/Cursor a diario · 2+ años · B2 |
 
 ## Nuevas del barrido del 5 de noviembre — ver `Vacantes_2026-11-05.md`
 
 | Vacante | Enlace | Por qué |
 |---|---|---|
 | **Sermo (vía Scale Army) — Forward Deployed AI Engineer** · remoto EE. UU. y LATAM | https://www.remotefront.com/remote-jobs/scale-army-forward-deployed-ai-engineer-fpd4e | Agentes en producción con aprobación humana y evaluación · Python, .NET, React · español profesional · sin años en el post |
-| **Albert — New grad (AI) track** · remoto casi en cualquier lugar | correo a recruiting@albert.com | Python, Claude, Postgres, React · recién graduados que ya llevaron un LLM a usuarios reales |
-| **Global MVM — FullStack .NET/Angular/Azure** · remoto · primeros 25 | https://co.linkedin.com/jobs/view/4486788619 | Su stack · sin años · muro Azure |
-| **Uniandes — Ingeniero(a) de Calidad de Software e IA** · 90 post. | https://co.linkedin.com/jobs/view/4487753298 | Evaluación de IA generativa, inyección de prompts, alucinaciones · confirmar modalidad |
+| **Albert — New grad (AI) track** · remoto casi en cualquier lugar | ~~correo a recruiting@albert.com~~ **ya enviada el 5 nov** | Python, Claude, Postgres, React · recién graduados que ya llevaron un LLM a usuarios reales |
+| **Global MVM — FullStack .NET/Angular/Azure** · remoto · primeros 25 | ~~https://co.linkedin.com/jobs/view/4486788619~~ **cerrada para nuevos (21 nov)** | Su stack · sin años · muro Azure |
+| **Uniandes — Ingeniero(a) de Calidad de Software e IA** · 90 post. | ~~https://co.linkedin.com/jobs/view/4487753298~~ **cerrada (21 nov)** | Evaluación de IA generativa, inyección de prompts, alucinaciones · confirmar modalidad |
 
 ## Nuevas del barrido del 4 de noviembre — ver `Vacantes_2026-11-04.md`
 
@@ -41,8 +63,8 @@
 | **Evaboot — Agentic Python Engineer** · remoto mundial · **USD 60–120K/año** | https://forms.gle/ALgZfzwpZU8UXvxg8 | Reabrió · "autodidacts welcome" · respuesta en ≤2 semanas · pide sesión de Google |
 | **MixRank (YC) — Junior Software Engineer** · remoto global | https://www.ycombinator.com/companies/mixrank/jobs/Fnwsojk-junior-software-engineer-remote-global-full-time | **0–3 años** · Python, PostgreSQL, Linux · destacar proyectos propios |
 | **karvio — Full-Stack Semi Senior AI-native** · remoto Colombia | https://www.linkedin.com/posts/faridsesin_hiring-estamoscontratando-ia-activity-7523510081913606145-7u2- | Mensaje directo al CTO (Farid Sesin) · Claude Code a diario · muro NestJS y 3 años |
-| **Search Latam — Full Stack con IA** · remoto Colombia | https://www.linkedin.com/posts/arhs86_buenos-d%C3%ADas-comunidad-estamos-buscando-en-activity-7523774417664053250-ITv1 | CV a mangel@searchlatam.com con vacante y aspiración salarial · sin años |
-| **Fundación delamujer — Analista de IA** · 60 post. | https://co.linkedin.com/jobs/view/4487019997 | LangChain/LangGraph, AWS/GCP · 2 años · confirmar modalidad |
+| **Search Latam — Full Stack con IA** · remoto Colombia | https://www.linkedin.com/posts/arhs86_buenos-d%C3%ADas-comunidad-estamos-buscando-en-activity-7523774417664053250-ITv1 | ~~CV a mangel@searchlatam.com con vacante y aspiración salarial~~ **enviada el 21 nov** |
+| **Fundación delamujer — Analista de IA** · 60 post. | ~~https://co.linkedin.com/jobs/view/4487019997~~ **cerrada (21 nov)** | LangChain/LangGraph, AWS/GCP · 2 años · confirmar modalidad |
 | **AfterQuery — Full Stack Engineer, AI Trainer** · USD 70–85/h | https://www.glassdoor.com/job-listing/j?jl=1010315225207 | Discutible · confirmar que aceptan Colombia |
 
 ## Nuevas del barrido con Apify del 2 de noviembre — ver `Vacantes_2026-11-02.md`
@@ -51,10 +73,10 @@
 |---|---|---|
 | **BuilderBot Pro — AI Builder (Claude Code, n8n)** · remoto LATAM · **USD 2.500–3.000** | https://builderbot.techfektor.com/ai-builder | Sin años · agentes que se arreglan solos, GoHighLevel, webhooks · ⚠️ Loom público de 2–3 min obligatorio |
 | **EPAM — AI Engineer, MCP Platform Governance** · 100 % remoto | https://careers.epam.com/en/vacancy/bltmtitqtemwvhxim5a_es | 2+ años · MCP, OAuth/OIDC, idempotencia, reintentos · muro AWS |
-| **Be.Change — Full Stack Senior React y Python** · 100 % remoto | https://join.com/companies/bechangeconsulting/16894030-desarrollador-a-full-stack-senior-react-y-python | FastAPI, PostgreSQL, SSO, GCP, IA · muro 3+ años |
+| **Be.Change — Full Stack Senior React y Python** · 100 % remoto | ~~https://join.com/companies/bechangeconsulting/16894030-desarrollador-a-full-stack-senior-react-y-python~~ **cerrada (21 nov)** | FastAPI, PostgreSQL, SSO, GCP, IA · muro 3+ años |
 | **Shokworks — Full-Stack AI Developer** · COP 6–7,9 M | http://co.indeed.com/job/full-stack-ai-developer-a37ba71f19a1c537 | Python, RAG, agentes · AWS · salario bajo |
 | **Business Partner Consulting — Ingeniero IA Junior ("Desarrollador Claude")** · remoto · medio tiempo · **COP 4,5–6 M** | http://co.indeed.com/job/ingeniero-ia-junior-514b79e28339b0e0 | Apps con Claude, integraciones, calidad de respuestas · medio tiempo, sirve en paralelo · aviso corto: preguntar cliente y contrato |
-| **CaseWare — Software Developer in Test II** · remoto Colombia, indefinido | https://jobs.lever.co/caseware/8bbd85f4-bd8d-44d3-9879-8cb9d872fadf | Discutible · pruebas de sistemas agénticos · muro 2+ años en QA, Cypress/Pact/K6, AWS |
+| **CaseWare — Software Developer in Test II** · remoto Colombia, indefinido | ~~https://jobs.lever.co/caseware/8bbd85f4-bd8d-44d3-9879-8cb9d872fadf~~ **cerrada (21 nov)** | Discutible · pruebas de sistemas agénticos · muro 2+ años en QA, Cypress/Pact/K6, AWS |
 
 ## Nuevas del barrido del 1 de noviembre — ver `Vacantes_2026-11-01.md`
 
@@ -62,7 +84,7 @@
 |---|---|---|
 | **WarriorBabe — AI Automation Specialist** · remoto · 25 post. | https://co.linkedin.com/jobs/view/4485687080 | Sin años · n8n + Claude + Python/JS, webhooks, reintentos, duplicados · contrato |
 | **Sapling — Founding AI Engineer** · **USD 4.500–7.000** · 81 post. | https://www.getonbrd.com/jobs/founding-ai-engineer-sapling-remote | Agentes para salud con evals y revisión humana · sin años · postulación rápida |
-| **Solvo Global — AI Engineer** · remoto · 87 post. | https://co.linkedin.com/jobs/view/4483482699 | Python, LLMs, RAG, agentes · muro 3+ años, hora del Pacífico |
+| **Solvo Global — AI Engineer** · remoto · 87 post. | ~~https://co.linkedin.com/jobs/view/4483482699~~ **cerrada (21 nov)** | Python, LLMs, RAG, agentes · muro 3+ años, hora del Pacífico |
 | **Solum Health (YC) — Founding Full Stack** · 145 post. | https://co.linkedin.com/jobs/view/4485910812 | FastAPI/Next.js, evals, Claude Code · ⚠️ semanas de 6 días, 10–12 h |
 
 ## Nuevas del barrido del 30 de octubre — ver `Vacantes_2026-10-30.md`
@@ -88,7 +110,7 @@
 
 | Vacante | Enlace | Por qué |
 |---|---|---|
-| **Giunti Psychometrics — Back End Developer** · remoto Colombia · **COP 7,7–9 M** · 169 post. | https://co.linkedin.com/jobs/view/4481431932 | Python + FastAPI + integraciones ERP/CRM · Laravel deseable |
+| **Giunti Psychometrics — Back End Developer** · remoto Colombia · **COP 7,7–9 M** · 169 post. | ~~https://co.linkedin.com/jobs/view/4481431932~~ **aviso cerrado para nuevos (21 nov); el proceso de Saúl sigue en prueba técnica, ver Postulaciones #43** | Python + FastAPI + integraciones ERP/CRM · Laravel deseable |
 | **RappiPay — AI Engineer I** · 133 post. | https://co.linkedin.com/jobs/view/4481469114 | "0 a 2 años" · LLMs, RAG, tool calling, agentes · muro ML clásico |
 | **levelUp — Forward Deployed Engineer** · LatAm · USD | talent@hrlevel-up.com | **Por correo** · preguntar stack y salario |
 

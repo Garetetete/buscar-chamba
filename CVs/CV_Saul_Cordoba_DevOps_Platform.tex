@@ -27,6 +27,7 @@
 \setlist[itemize]{leftmargin=1.2em, itemsep=1pt, topsep=1.5pt, parsep=0pt, partopsep=0pt}
 
 \begin{document}
+\setlength{\parindent}{0pt}
 
 %--- HEADER ---
 \begin{center}
@@ -43,7 +44,7 @@
 %--- HABILIDADES TÉCNICAS ---
 \section{HABILIDADES TÉCNICAS}
 \begin{itemize}
-    \item \textbf{Contenedores y orquestación:} Docker, Docker Compose multi-entorno (dev/QA/test), Dockerfiles multi-servicio, healthchecks, autoheal, límites de recursos, rotación de logs.
+    \item \textbf{Contenedores y orquestación:} Docker, Docker Compose en varios entornos (dev, QA, test), Dockerfiles de varios servicios, healthchecks, autoheal, límites de recursos, rotación de logs.
     \item \textbf{CI/CD:} Azure DevOps Pipelines, GitHub Actions, despliegue continuo, gestión de pipelines y repositorios, quality gates (ruff, pytest).
     \item \textbf{Infraestructura:} Linux (avanzado), SSH y despliegue remoto en servidores, nginx (reverse proxy), ngrok, Railway, Google Cloud (Vertex AI, Secret Manager, Cloud Storage/Logging).
     \item \textbf{Seguridad y auth:} Keycloak (OAuth2/OIDC), JWT, cifrado de secretos (Fernet), Row-Level Security en PostgreSQL.
@@ -57,7 +58,7 @@
 \textbf{Desarrollador de Software} \hfill \textbf{2025 -- Presente} \\
 \textit{SASOFTCO} \hfill \textit{Villavicencio, Colombia}
 \begin{itemize}
-    \item \textbf{Plataforma SaaS en producción} (de análisis documental con IA, que \textbf{creé desde cero de extremo a extremo}): orquesté \textbf{8 servicios con Docker Compose} — API FastAPI, microservicio .NET, conversor LibreOffice headless, nginx, Keycloak, PostgreSQL 15, contenedor de backups y autoheal — con healthchecks dependientes (\texttt{/health/ready}), límites de recursos y rotación de logs JSON.
+    \item \textbf{Plataforma SaaS en producción} (de análisis documental con IA, que \textbf{creé desde cero de extremo a extremo}): orquesté \textbf{8 servicios con Docker Compose} --- API FastAPI, microservicio .NET, conversor LibreOffice headless, nginx, Keycloak, PostgreSQL 15, contenedor de backups y autoheal --- con healthchecks dependientes (\texttt{/health/ready}), límites de recursos y rotación de logs JSON.
     \item \textbf{Entornos múltiples}: compose separados para desarrollo, QA y test con sus respectivos archivos de entorno; scripts de arranque y operación en PowerShell y Bash (auto-detección de rutas, reset de base de datos, entrypoints).
     \item \textbf{Resiliencia y datos}: backups automáticos de PostgreSQL cada 24h con retención de 14 días; contenedor autoheal que reinicia servicios con healthcheck fallido; cifrado de secretos en reposo y Google Secret Manager.
     \item \textbf{Autenticación centralizada}: Keycloak (OAuth2/OIDC) desplegado en contenedor con validación JWT server-side y realm propio; aislamiento multi-tenant con seguridad a nivel de fila (RLS) en PostgreSQL.
